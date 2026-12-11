@@ -158,14 +158,6 @@
 
 ---
 
-<!-- 📊 GITHUB STATISTICS -->
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ilayarajanithish&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=BAE6FD&border_color=0D1117" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilayarajanithish&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=BAE6FD&border_color=0D1117" />
-</p>
-
 <!-- 🔥 GITHUB STREAK -->
 <h2 align="center">🔥 Contribution Streak</h2>
 
