@@ -20,7 +20,7 @@
 <h1 align="center">Hey there, I'm Nithish I 👋</h1>
 
 <h3 align="center">
-❤️   Full-Stack Developer | AI Enthusiast | Tech Explorer
+❤️   Full-Stack Developer | Data Analyst | QA Engineer
 </h3>
 
 <p align="center">
