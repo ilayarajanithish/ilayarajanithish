@@ -20,7 +20,7 @@
 <h1 align="center">Hey there, I'm Nithish I 👋</h1>
 
 <h3 align="center">
-❤️   Full-Stack Developer | Data Analyst | QA Engineer
+🐍 Python Developer | 🎓 MCA 2026 | 💻 Python | 🌐 Django | 🗄️ SQL | 🟢 Node.js | 🐬 MySQL | 🔗 REST API | 🛠️ Git & GitHub | 🏠 3D Modeling | ☁️ AWS Certified | 📊 Data Analyst | 📈 Tableau | 📉 Power BI | 🤖 Scikit-learn | 🛠️ QA Engineer
 </h3>
 
 <p align="center">
